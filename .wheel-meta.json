@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1123,
+  "structure": "umbrella",
+  "slug": "ipswichretainingwalls-150",
+  "project": "retaining-walls-ipswich-617f5f47044071369c6fa38bb128c3f6ec758b2",
+  "parent_t1_ref": "ipswichretainingwalls-001",
+  "node_role": "buffer",
+  "money_target": "ipswichretainingwalls.com",
+  "primary_kw": "retaining walls ipswich",
+  "intended_url": "https://aumedia.neocities.org/retaining-walls-ipswich-617f5f47044071369c6fa38bb128c3f6ec758b2/",
+  "tier": "T2",
+  "writeback_nonce": "0d31f644a36a0f2a",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/retaining-walls-ipswich/",
+      "anchor": "Retaining Walls Ipswich: Practical Scope And Quote Checks",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
